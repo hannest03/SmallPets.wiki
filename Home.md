@@ -1,9 +1,9 @@
 Welcome to the SmallPets wiki!
 <ul>
 
-<li><a href="">Installation</a></li>
+<li><a href="Installation">Installation</a></li>
 <li>
-<a href="">Pets
+<a href="Pets">Pets
 </a>
 
 <ul>

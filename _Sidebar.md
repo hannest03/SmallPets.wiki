@@ -1,6 +1,7 @@
 <ul>
 
 <li><a href="Installation">Installation</a></li>
+<li><a href="Commands">Commands</a></li>
 <li>
 <a href="Pets">Pets</a>
 

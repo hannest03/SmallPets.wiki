@@ -1,4 +1,4 @@
-You can unlock pets and level them up to get special abilities.<br>
+You can unlock pets and level them up to get special abilities.
 The maximum level is 100, after each level it gets harder to level the pet up.
 
 You gain exp by mining ores and killing mobs.

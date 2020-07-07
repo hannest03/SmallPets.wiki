@@ -1,5 +1,9 @@
 These are currently all commands:
 
-- smallpets | No permission
-- smallpets admin | smallpets.admin
-- smallpets admin givepet <user> <type> | smallpets.admin.givepet or smallpets.admin.givepet.*
+<ul>
+
+<li><p>smallpets | No permission</p></li>
+<li><p>smallpets admin | smallpets.admin</p></li>
+<li><p>smallpets admin givepet <user> <type> | smallpets.admin.givepet or smallpets.admin.givepet.*</p></li>
+
+</ul>

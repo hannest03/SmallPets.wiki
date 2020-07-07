@@ -2,6 +2,7 @@ Welcome to the SmallPets wiki!
 <ul>
 
 <li><a href="Installation">Installation</a></li>
+<li><a href="Installation">Commands</a></li>
 <li>
 <a href="Pets">Pets</a>
 

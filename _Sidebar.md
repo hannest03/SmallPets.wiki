@@ -1,6 +1,6 @@
 <ul>
 
-<li><a href="/">Home</a></li>
+<li><a href="/SmallCodee/SmallPets/wiki">Home</a></li>
 <li><a href="Installation">Installation</a></li>
 <li><a href="Commands">Commands</a></li>
 <li>

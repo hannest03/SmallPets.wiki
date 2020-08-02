@@ -17,4 +17,6 @@ Welcome to the SmallPets wiki!
 
 </li>
 
+<li><a href="Languages">Languages</a></li>
+
 </ul>

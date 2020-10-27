@@ -3,6 +3,7 @@ Welcome to the SmallPets wiki!
 
 <li><a href="Installation">Installation</a></li>
 <li><a href="ProtocolLib">ProtocolLib</a></li>
+<li><a href="PlaceholderAPI">PlaceholderAPI</a></li>
 <li><a href="Commands">Commands</a></li>
 <li>
 <a href="Pets">Pets</a>

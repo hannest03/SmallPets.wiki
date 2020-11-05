@@ -14,6 +14,9 @@
 <li><a href="Penguin">Penguin</a></li>
 <li><a href="Monkey">Monkey</a></li>
 <li><a href="Panda">Panda</a></li>
+<li><a href="Fish">Fish</a></li>
+<li><a href="Skeleton">Skeleton</a></li>
+<li><a href="Silverfish">Silverfish</a></li>
 
 </ul>
 

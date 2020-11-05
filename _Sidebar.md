@@ -13,6 +13,7 @@
 <li><a href="Tiger">Tiger</a></li>
 <li><a href="Penguin">Penguin</a></li>
 <li><a href="Monkey">Monkey</a></li>
+<li><a href="Panda">Panda</a></li>
 
 </ul>
 

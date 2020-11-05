@@ -4,6 +4,7 @@ These are currently all placeholders:
 %smallpets_selected% Which pet a user has selected
 %smallpets_registeredPets% How many pets are registered
 
+%smallpets_PETTYPE_level% The level of the pet
 %smallpets_PETTYPE_exp% Exp of the pet
 %smallpets_PETTYPE_required_exp% Exp required for the next level
 %smallpets_PETTYPE_exp_all% All exp which the pet has collected

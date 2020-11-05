@@ -1,0 +1,2 @@
+<div>You can unlock the pet by crafting it, the recipe is as follows:</div>
+<img src="https://user-images.githubusercontent.com/42945799/98233545-847beb80-1f5f-11eb-8d6e-fdd43e7549d3.PNG" alt="craftingRecipe">

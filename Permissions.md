@@ -1,2 +1,2 @@
-When the _requirePermission _is set to _true _you have to give the people who are allowed to use the pet the _smallpets.allow.PETTYPE_ permissions,
+When the _requirePermissionis set to _true _ you have to give the people who are allowed to use the pet the _smallpets.allow.PETTYPE_ permissions,
 if the field is set to _false _you have to give the people who aren't allowed to use the pet the _smallpets.forbid.PETTYPE_ permission, else they can use any pet.

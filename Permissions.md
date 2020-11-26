@@ -1,2 +1,2 @@
-When the requirePermissionis set to true you have to give the people who are allowed to use the pet the smallpets.allow.PETTYPE permissions,<br>
-if the field is set to false you have to give the people who aren't allowed to use the pet the smallpets.forbid.PETTYPE permission,<br> else they can use any pet.
+When the requirePermissionis set to true you have to give the people who are allowed to use the pet the smallpets.allow.PETTYPE permissions.<br>
+If the field is set to false you have to give the people who aren't allowed to use the pet the smallpets.forbid.PETTYPE permission,<br> else they can use any pet.

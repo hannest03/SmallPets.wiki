@@ -5,7 +5,7 @@ These are currently all commands:
 <li><p>smallpets | smallpets.dontUseInventory to not be able to use it</p></li>
 <li><p>smallpets discord</p></li>
 <li><p>smallpets donate</p></li>
-<li><p>smallpets select TYPE </p></li>
+<li><p>smallpets select UUID </p></li>
 <li><p>smallpets admin pettypes| smallpets.pettypes or smallpets.*</p></li>
 <li><p>smallpets admin savelanguages | smallpets.savelanguages or smallpets.*</p></li>
 <li><p>smallpets admin givepet USER TYPE | smallpets.givepet or smallpets.*</p></li>

@@ -24,5 +24,13 @@ Welcome to the SmallPets wiki!
 </li>
 
 <li><a href="Languages">Languages</a></li>
+<li>
+<a href="Database">Database</a>
+
+<ul>
+<li><a href="Convert-old-saves">Convert old saves</a></li>
+</ul>
+
+</li>
 
 </ul>
